@@ -10,7 +10,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-Then query:
+Then open in your browser or query:
 - `http://127.0.0.1:8000/jobs`
 - `http://127.0.0.1:8000/jobs?city=Pune&q=analyst`
 - `http://127.0.0.1:8000/jobs?city=bangalore&fresher_only=false`
